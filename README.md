@@ -42,7 +42,7 @@ I’m interested in Marketing Technology (Martech), Marketing & Business Intelli
 
 
 <p align="center">
-  <a href="mailto:jesusujjkazaji@gmai.com">
+  <a href="mailto:jesusujjkazaji@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
