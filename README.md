@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
+    <img src="https:// + img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL Server" />
-  <img src="https://shields.io" alt="Power BI" />
+  <img src="https:// + img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https:// + img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server" />
+  <img src="https:// + img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
 </p>
 
 BCom Marketing Management student building practical analytics projects with Python, SQL Server, and Power BI. I’m interested in using data to understand business performance, improve reporting, and support better marketing decisions.
