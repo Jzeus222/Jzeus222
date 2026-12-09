@@ -1,9 +1,14 @@
 # Jesus Kazaji | Marketing Technology & Data Analytics
 
+<h1 align="center">Jesus Kazaji | Marketing Technology & Data Analytics</h1>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/jesus-kazaji">
-    <img src="https://shields.io" alt="LinkedIn" />
+  <a href="https://linkedin.com">
+    <img src="https://badgen.net" alt="LinkedIn" />
   </a>
+  <img src="https://badgen.net" alt="Python" />
+  <img src="https://badgen.net" alt="SQL Server" />
+  <img src="https://badgen.net" alt="Power BI" />
 </p>
 
 BCom Marketing Management student building practical analytics projects with Python, SQL Server, and Power BI. I’m interested in using data to understand business performance, improve reporting, and support better marketing decisions.
