@@ -37,6 +37,7 @@ I build end-to-end data pipelines and commercial models using **Python (Pandas),
 - **Development Workflow:** AI-Assisted Scripting, Prompt Engineering, Low-Code Frameworks.
 - **Tools Handled:** Python (Pandas), SQL Server, Power BI, Advanced Excel.
 
+
 I’m interested in Marketing Technology (Martech), Marketing & Business Intelligence  Analytics, Marketing Automation and Marketing Operations opportunities.
 
 
