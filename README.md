@@ -1,5 +1,3 @@
-# Jesus Kazaji | Marketing Technology & Data Analytics
-
 <h1 align="center">Jesus Kazaji | Marketing Technology & Data Analytics</h1>
 
 <p align="center">
