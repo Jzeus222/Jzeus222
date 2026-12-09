@@ -39,11 +39,13 @@ I build end-to-end data pipelines and commercial models using **Python (Pandas),
 
 I’m interested in Marketing Technology (Martech), Marketing & Business Intelligence  Analytics, Marketing Automation and Marketing Operations opportunities.
 
+
 <p align="center">
   <a href="mailto:jesusujjkazaji@gmai.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
+
 
 ---
 
