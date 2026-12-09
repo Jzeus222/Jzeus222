@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <a href="https://linkedin.com">
+  <a href="https://www.linkedin.com/in/jesus-kazaji">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
